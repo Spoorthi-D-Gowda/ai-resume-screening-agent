@@ -1,6 +1,5 @@
 <span style="color:#2E86C1; font-weight:700;">AI Resume Screening Agent</span>
 
-![Architecture Diagram](assets\architecture.png)
 
 
 <span style="color:#1A5276; font-weight:700;">a. Overview</span>
